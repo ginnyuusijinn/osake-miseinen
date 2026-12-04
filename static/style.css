@@ -526,7 +526,7 @@ body.osake {
     height: auto;
   }
 
-  /* 8. 選択画面の白枠（カード）サイズをスマホ用に統一 */
+  /* PC・スマホ共通：選択画面の白枠サイズを統一 */
   body .container,
   body .box,
   body .card,
@@ -538,8 +538,8 @@ body.osake {
   .card {
     flex: 0 0 auto !important;
     width: 100% !important;
-    max-width: 360px !important;
-    padding: 24px 18px !important;
+    max-width: 460px !important;
+    padding: 32px 28px !important;
     margin: 0 auto !important;
     border-radius: 20px !important;
     box-sizing: border-box !important;
