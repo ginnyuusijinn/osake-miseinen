@@ -537,10 +537,10 @@ body.osake {
   
 }
 
-/* PC・スマホ共通：白枠の位置を上から固定 */
-body.index {
-  align-items: flex-start !important;
-  padding-top: 40px !important;
+/* PC・スマホ共通：白枠を上下中央に配置 */
+body.index,
+body.volume {
+  align-items: center !important;
 }
 
 /* PC・スマホ共通：選択画面の白枠サイズを統一 */
