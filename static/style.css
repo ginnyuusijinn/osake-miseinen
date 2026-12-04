@@ -527,6 +527,9 @@ body.osake {
   }
 
   /* 8. 選択画面の白枠（カード）サイズをスマホ用に統一 */
+  body .container,
+  body .box,
+  body .card,
   .index .container,
   .taste .container,
   .volume .container,
