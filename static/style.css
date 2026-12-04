@@ -503,9 +503,18 @@ body.osake {
   }
 
   /* 6. ボタンのサイズ調整 */
-  .start-button, .btn, a.button {
+  .start-button {
+    display: inline-block;
+    width: auto;
+    max-width: 240px;
+    margin: 20px auto 0;
+    padding: 12px 24px;
+    font-size: 1rem;
+    text-align: center;
+  }
+  .btn, a.button {
     display: block;
-    width: 100%; /* ボタンをスマホ幅いっぱいに広げて押しやすくする */
+    width: 100%;
     padding: 14px 0;
     font-size: 1.1rem;
     text-align: center;
