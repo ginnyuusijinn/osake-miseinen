@@ -468,7 +468,7 @@ body.osake {
     margin: -10px -10px 0 -10px;
   }
   .hero h1 {
-    font-size: 1.6rem !important; /* スマホ用メインタイトル */
+    font-size: 1.3rem !important; /* ここで「あなたに合った井上酒造・櫻の郷酒造のお酒を見つけませんか」の文字の大きさ変えられる */
     line-height: 1.4;
   }
   .hero p {
