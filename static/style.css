@@ -526,6 +526,15 @@ body.osake {
     height: auto;
   }
 
+  body.volume .container,
+  .volume .container {
+    padding: 40px 30px;
+    max-width: 500px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+  }
+  
   /* PC・スマホ共通：選択画面の白枠サイズを統一 */
   body .container,
   body .box,
