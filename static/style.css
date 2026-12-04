@@ -529,13 +529,16 @@ body.osake {
   /* 8. 選択画面の白枠（カード）サイズをスマホ用に統一 */
   .index .container,
   .taste .container,
-  .container {
-    width: 100%;
-    max-width: 360px;
-    padding: 24px 18px;
-    margin: 0 auto;
-    border-radius: 20px;
-    box-sizing: border-box;
+  .volume .container,
+  .container,
+  .box,
+  .card {
+    width: 100% !important;
+    max-width: 360px !important;
+    padding: 24px 18px !important;
+    margin: 0 auto !important;
+    border-radius: 20px !important;
+    box-sizing: border-box !important;
   }
   
 }
