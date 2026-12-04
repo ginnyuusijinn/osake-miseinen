@@ -535,23 +535,24 @@ body.osake {
     margin: 0 auto;
   }
   
-  /* PC・スマホ共通：選択画面の白枠サイズを統一 */
-  body .container,
-  body .box,
-  body .card,
-  .index .container,
-  .taste .container,
-  .volume .container,
-  .container,
-  .box,
-  .card {
-    flex: 0 0 auto !important;
-    width: 100% !important;
-    max-width: 460px !important;
-    padding: 32px 28px !important;
-    margin: 0 auto !important;
-    border-radius: 20px !important;
-    box-sizing: border-box !important;
-  }
-  
 }
+
+/* PC・スマホ共通：選択画面の白枠サイズを統一 */
+body .container,
+body .box,
+body .card,
+.index .container,
+.taste .container,
+.volume .container,
+.container,
+.box,
+.card {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  padding: 32px 28px !important;
+  margin: 0 auto !important;
+  border-radius: 20px !important;
+  box-sizing: border-box !important;
+}
+  
