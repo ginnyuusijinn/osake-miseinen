@@ -584,4 +584,5 @@ body.taste .ticks span {
   white-space: nowrap !important;
   width: auto !important;
   flex: 0 1 auto !important;
+  transform: none !important;
 }
