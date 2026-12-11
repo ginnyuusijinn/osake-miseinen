@@ -586,3 +586,13 @@ body.taste .ticks span {
   flex: 0 1 auto !important;
   transform: none !important;
 }
+
+/* 種類選択・容量選択の見出しサイズを統一（スマホでも1行に収める） */
+body.index .container h1,
+body.index .container h2,
+body.volume .container h1,
+body.volume .container h2 {
+  font-size: clamp(0.95rem, 4.2vw, 1.3rem) !important;
+  line-height: 1.4 !important;
+  margin-bottom: 30px !important;
+}
