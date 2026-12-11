@@ -566,3 +566,22 @@ body .card,
   box-sizing: border-box !important;
 }
   
+/* 味わい診断：スライダー下の目盛りが白枠からはみ出さないように調整 */
+body.taste .ticks {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 0 2px !important;
+}
+
+body.taste .ticks span {
+  font-size: 0.78rem !important;
+  white-space: nowrap !important;
+  width: auto !important;
+  flex: 0 1 auto !important;
+}
