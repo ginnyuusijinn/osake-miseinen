@@ -587,11 +587,15 @@ body.taste .ticks span {
   transform: none !important;
 }
 
-/* 種類選択・容量選択の見出しサイズを統一（スマホでも確実に1行に収める） */
+/* 種類選択・容量選択の見出しサイズを統一（スマホでも読みやすい大きさ） */
 body:not(.taste) .container h1,
-body:not(.taste) .container h2 {
-  font-size: clamp(0.75rem, 3.5vw, 1.3rem) !important;
+body:not(.taste) .container h2,
+body:not(.taste) .box h1,
+body:not(.taste) .box h2,
+body:not(.taste) .card h1,
+body:not(.taste) .card h2 {
+  font-size: clamp(1.25rem, 5vw, 1.45rem) !important;
   line-height: 1.4 !important;
   margin-bottom: 30px !important;
-  white-space: nowrap !important;
+  white-space: normal !important;
 }
