@@ -1707,4 +1707,186 @@
     "link": "https://shochu-dojo.jp/?pid=158061989",
     "price_score": 1
   }
+  {
+    "name": "日向の夏子（炭酸入）",
+    "type": "リキュール",
+    "image": "himukanonatsuko_275.jpg",
+    "abv": 6,
+    "volume_ml": 275,
+    "container": "瓶",
+    "price": 539,
+    "aroma": 5,
+    "flavor": 5,
+    "aftertaste": 4,
+    "link": "https://shochu-dojo.jp/?pid=180255718",
+    "price_score": 1
+  }
+  {
+    "name": "九州発",
+    "type": "デーツ焼酎",
+    "image": "kusuta_720.jpg",
+    "abv": 25,
+    "volume_ml": 720,
+    "container": "瓶",
+    "price": 1980,
+    "aroma": 2,
+    "flavor": 1,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=180256009",
+    "price_score": 3
+  }
+  {
+    "name": "赤飫肥杉",
+    "type": "芋焼酎",
+    "image": "akasugi_25_4000.jpg",
+    "abv": 25,
+    "volume_ml": 4000,
+    "container": "大容量PET",
+    "price": 4460,
+    "aroma": 3,
+    "flavor": 4,
+    "aftertaste": 4,
+    "link": "https://shochu-dojo.jp/?pid=191965079",
+    "price_score": 4
+  }
+  {
+    "name": "完熟芋焼酎 kunkun",
+    "type": "芋焼酎",
+    "image": "kunkun_25_1800.jpg",
+    "abv": 25,
+    "volume_ml": 1800,
+    "container": "瓶",
+    "price": 2970,
+    "aroma": 1,
+    "flavor": 2,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=193746288",
+    "price_score": 3
+  }
+  {
+    "name": "完熟芋焼酎 kunkun",
+    "type": "芋焼酎",
+    "image": "kunkun_25_900.jpg",
+    "abv": 25,
+    "volume_ml": 900,
+    "container": "瓶",
+    "price": 1595,
+    "aroma": 1,
+    "flavor": 2,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=193746760",
+    "price_score": 2
+  }
+  {
+    "name": "飫肥杉 原酒",
+    "type": "芋焼酎",
+    "image": "obisugi_genshu_38_180.jpg",
+    "abv": 38,
+    "volume_ml": 180,
+    "container": "瓶",
+    "price": 990,
+    "aroma": 2,
+    "flavor": 3,
+    "aftertaste": 2,
+    "link": "https://shochu-dojo.jp/?pid=193745727",
+    "price_score": 1
+  }
+  {
+    "name": "飫肥杉 原酒 特撰ブレンド",
+    "type": "芋焼酎",
+    "image": "obisugi_gensyu_tokusen_37_180.jpg",
+    "abv": 37,
+    "volume_ml": 180,
+    "container": "瓶",
+    "price": 990,
+    "aroma": 2,
+    "flavor": 3,
+    "aftertaste": 2,
+    "link": "https://shochu-dojo.jp/?pid=193746004",
+    "price_score": 1
+  }
+  {
+    "name": "孤独な天使",
+    "type": "デーツ焼酎",
+    "image": "kodokunatensi_36_180.jpg",
+    "abv": 36,
+    "volume_ml": 180,
+    "container": "瓶",
+    "price": 990,
+    "aroma": 2,
+    "flavor": 1,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=193745949",
+    "price_score": 1
+  }
+  {
+    "name": "ONE LOVE OBISUGI",
+    "type": "芋焼酎",
+    "image": "ONELOVEOBISUGI_20_90.jpg",
+    "abv": 20,
+    "volume_ml": 900,
+    "container": "瓶",
+    "price": 1045,
+    "aroma": 5,
+    "flavor": 5,
+    "aftertaste": 5,
+    "link": "https://shochu-dojo.jp/?pid=193748366",
+    "price_score": 2
+  }
+  {
+    "name": "EMO Blue",
+    "type": "芋焼酎",
+    "image": "EMOBlue_25_720.jpg",
+    "abv": 25,
+    "volume_ml": 720,
+    "container": "瓶",
+    "price": 1628,
+    "aroma": 4,
+    "flavor": 4,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=166041017",
+    "price_score": 2
+  }
+  {
+    "name": "EMO Blue",
+    "type": "芋焼酎",
+    "image": "EMOBlue_25_1800.jpg",
+    "abv": 25,
+    "volume_ml": 1800,
+    "container": "瓶",
+    "price": 2750,
+    "aroma": 4,
+    "flavor": 4,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=166040795",
+    "price_score": 2
+  }
+  {
+    "name": "EMO T",
+    "type": "ジン・スピリッツ",
+    "image": "EMOT_23_1800.jpg",
+    "abv": 23,
+    "volume_ml": 1800,
+    "container": "瓶",
+    "price": 3850,
+    "aroma": 3,
+    "flavor": 4,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=166041263",
+    "price_score": 2
+  }
+  {
+    "name": "EMO T",
+    "type": "ジン・スピリッツ",
+    "image": "EMOT_23_720.jpg",
+    "abv": 23,
+    "volume_ml": 720,
+    "container": "瓶",
+    "price": 2079,
+    "aroma": 3,
+    "flavor": 4,
+    "aftertaste": 3,
+    "link": "https://shochu-dojo.jp/?pid=166041269",
+    "price_score": 2
+  }
 ]
